@@ -1,0 +1,16 @@
+[
+    {"Nome": "Sataca","idade": 24},
+    {"Estudo":"Ciência da computação","Ensino":"Superior","Tempo em curso":2},
+    
+    {
+        "Exemplo":"Este é outro exemplo JSONde ",
+        "Passos":22,
+        "Carro":"Mazda",
+        "Modelo":"Subprime",
+        "Especificações":[
+            {"Luz":"verde"},
+            {"Preço":144.234},
+            {"Ano":2020}
+        ]
+    }
+]
